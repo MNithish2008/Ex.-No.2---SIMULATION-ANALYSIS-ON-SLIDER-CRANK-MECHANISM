@@ -49,8 +49,8 @@
 
 
 
-### Name:N.M.Santhosh
-### Register Number:26006601
+### Name:M NITHISH
+### Register Number:26011090
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
